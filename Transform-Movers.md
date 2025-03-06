@@ -29,3 +29,15 @@ Default value is `true`.
 ### Custom Curve
 
 Allows defining a custom interpolation curve. Values are evaluated only from `0` to `1`. To use, set the Mode to `Curve`.
+
+### Preview Transformed
+
+Updates the current transform to its transformed position.
+
+### Preview Original
+
+Updates the current transform to its original position.
+
+### Reset
+
+Resets the original and transformed settings to the current transform.
