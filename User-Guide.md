@@ -6,6 +6,16 @@ Signals allow you to drive trains more safely, as they can warn you about the st
 
 This system is based on the Yugoslav system, itself based on the German one, as such it matches the location of DV. It doesn't have *all* features of the system however, as that would require manual signal placement for more complex rules, and gameifies some bits to make it easier to use in multiplayer (like the presence of semaphores on all junctions outside stations).
 
+### Reserving Signals
+
+The mod adds a new menu to the comms radio that allows reserving signals. Just point the laser at one, choose the duration, and the signal will be reserved, which means any other signal pointing towards these tracks will show a "Stop" aspect. Switches will also be aligned for you, preventing switch trailing.
+
+### Mod Settings
+
+* Custom Pack: choose signals from another mod instead of the default look.
+* Enable Special Matching Path: enables the optional matching path aspects in signals. Disabling this will not show reds when a switch is set against you. It is not guaranteed this is implemented by other signal packs.
+* Exit Signals on Storage Tracks: disable this to have shunting signals rather than exit signals on storage tracks of stations.
+
 # Reading Signals
 
 ## Main Signals
@@ -27,11 +37,11 @@ Main signals are made of a black rectangle with rounded top and bottom. They're 
 | <img width="48" alt="UI_M4_restricted_next_restricted" src="https://github.com/user-attachments/assets/533be7f3-5317-4c8e-b6ab-2999164f7a47" /> <img width="48" alt="UI_M5_restricted_next_restricted" src="https://github.com/user-attachments/assets/93228f68-7a71-4fe7-8809-b816cf90a727" /> | Restricted speed, expect restricted speed. |
 | <img width="48" alt="UI_M5_enter_restricted" src="https://github.com/user-attachments/assets/2d87289f-92c0-484a-a673-236ff58fc135" /> | Entry allowed into station, track may be obstructed, do not exceed 20km/h. |
 
-### What's Restricted Speed?
+### What is Restricted Speed?
 
 This means at least 1 switch in your current path is set to its diverging branch. This usually means the lower speed branch, but may not always be the case.
 
-### What's that final aspect?
+### What is that final aspect?
 
 The restricted entry aspect (red above flashing yellow) is shown only when the track into a station is occupied, and a reservation is made to allow entry. It is only ever shown by an entry signal. If the track is free, another, less restrictive aspect will be shown as usual.
 
@@ -113,3 +123,11 @@ Signals are named with a simple convention, depending on what are.
 * Repeater signals are named Pp`[SIGNAL]`.
 * Shunting signals, similar to block signals, just use a unique number.
 * Spacing signals are named according to the track number, and a unique letter.
+
+# Phone Reservation
+
+Before station entry signals, you can find an phone box marked with a **T** character, next to the tracks.
+
+<img width="192" alt="phone" src="https://github.com/user-attachments/assets/d8d065b5-54a0-48e6-a421-3628e989d664" />
+
+When you interact with it, you can reserve the entry signal for 60 seconds. If the reservation is a success, it will ring once. If the reservation fails, it will ring thrice. When interacting with the phone box and a reservation for the signal already exists, it will be cleared, and the phone will ring twice. Reserving through these is the same as reserving with the comms radio.
