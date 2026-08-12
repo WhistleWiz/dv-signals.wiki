@@ -67,10 +67,10 @@ Evaluates to true if the junction of the signal matches the conditions.
 Evaluates to true if all switches until the next signal match the conditions.
 
 * **Path Mode**: how to check.
-  * **AnyThrough: true if at least one switch is set to through.
-  * **AnyDiverging: true if at least one switch is not set to through.
-  * **AllThrough: true if all switches are set to through.
-  * **AllDiverging: true if no switches are set to through.
+  * **AnyThrough**: true if at least one switch is set to through.
+  * **AnyDiverging**: true if at least one switch is not set to through.
+  * **AllThrough**: true if all switches are set to through.
+  * **AllDiverging**: true if no switches are set to through.
 
 # Matching Branch
 
