@@ -5,7 +5,7 @@ Name formats depend on what type of signal controller we are working with. Signa
 > Letter format for numbers goes 1/A, 2/B, 3/C... 26/Z, 27/AA, 28/AB...
 
 >[!NOTE]
-> If there are multiple signals per controller (of the same type), their name has either a letter or number appended corresponding to their index. This one does start at 0.
+> If there are multiple signals per controller (of the same type), their name has either a letter or number appended corresponding to their index.
 
 # Generic Signals
 
@@ -64,6 +64,12 @@ Use the `Distant Format` and the `Repeater Format` respectively.
 
 * 0: Home signal name
 * 1: ID
+
+# Sub Distant Signals
+
+Distant signals that are part of regular signals are named after their parent signal, using the `Sub Distant Format`.
+
+* 0: Parent name
 
 # Buffer Stop Signals
 
