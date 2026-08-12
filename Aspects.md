@@ -114,11 +114,16 @@ Evaluates to true if the current signal allows shunting movements.
 
 Behaves the same way as the [Required Path](https://github.com/WhistleWiz/dv-signals/wiki/Aspects#required-path) set to inverted, but only if enabled in the mod options.
 
+# Special Require Reservation
+
+Requires a signal to be reserved, but only if enabled in the mod options.
+
 # Track Reserved
 
 Evaluates to true if any track after the signal is reserved by another signal.
 
-* **Invert**: if true, evaluates to true if the signal itself has reserved the track after it.
+* **By Self**: if true, evaluates to true if the signal itself has reserved the track after it.
+* **Invert**: if true, inverts the check result.
 
 # Train Detected
 
