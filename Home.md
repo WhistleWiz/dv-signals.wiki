@@ -14,6 +14,8 @@ Making your own signals follows the usual DV mod template. You'll need the Unity
 
 1. Open the `Project Settings`, then the `Player` tab. In the `Other Settings` dropdown, change the color space to `Linear`. Afterward, go to the `XR Settings` dropdown and set `Virtual Reality Enabled` to true, and `Stereo Rendering Mode` to `Single Pass`.
 
-2. Import `SignalCreator.unitypackage` into your project (right-click on your Assets folder in the Project tab and select `Import Package > Custom package...`, or drag and drop the package into the Assets tab).
+2. Open the [`Package Manager`](https://docs.unity3d.com/2019.4/Documentation/Manual/upm-ui.html) and add the `Newtonsoft Json` package.
+
+3. Import `SignalCreator.unitypackage` into your project (right-click on your Assets folder in the Project tab and select `Import Package > Custom package...`, or drag and drop the package into the Assets tab).
 
 All relevant items should now be found in the Context Menu under DV Signals. Please check the pages in the sidebar depending on what you are looking for.
